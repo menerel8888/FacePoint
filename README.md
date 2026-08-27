@@ -1,4 +1,4 @@
-This project is a software that enhances web accessibility for individuals with limited motor
+Hi there! This project is a software that enhances web accessibility for individuals with limited motor
 function by developing a software solution that allows users to control web navigation through
 facial movements. The software is called FacePoint and it is implemented in Python with Python
 binding of the cross-platform GUI toolkit Qt (PyQt) structure. Its facial landmark
